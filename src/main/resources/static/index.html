@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATTLESHIP | Command Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">⚓</span>
+            <span>BATTLE<span class="orange">SHIP</span></span>
+        </div>
+
+        <div class="nav-label">COMMAND</div>
+
+        <nav>
+            <a class="nav-item active" href="#">
+                <span>▦</span> Dashboard
+            </a>
+            <a class="nav-item" href="#game-modes">
+                <span>⚔</span> New Game
+            </a>
+            <a class="nav-item" href="#statistics">
+                <span>◷</span> Statistics
+            </a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">✦</div>
+            <h3>READY FOR WAR?</h3>
+            <p>Your fleet is waiting for its next mission.</p>
+            <button onclick="startGame()">DEPLOY NOW ↗</button>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="commander-card">
+                <div class="avatar">C</div>
+                <div>
+                    <strong>COMMANDER</strong>
+                    <small>Fleet Captain</small>
+                </div>
+                <span class="online-dot"></span>
+            </div>
+            <div class="version">BATTLESHIP SYSTEM v1.0</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">COMMAND CENTER / DASHBOARD</div>
+                <h2>Dashboard <span class="heading-mark">.</span></h2>
+            </div>
+
+            <div class="topbar-right">
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+                <div class="top-avatar">C</div>
+            </div>
+        </header>
+
+        <section class="welcome">
+
+            <div class="welcome-content">
+                <div class="welcome-tag">
+                    <span>✦</span> COMMANDER'S BRIEFING
+                </div>
+
+                <h1>THE OCEAN<br>
+                    IS <span>YOUR</span><br>
+                    BATTLEFIELD.
+                </h1>
+
+                <p>Your fleet is ready. Plan your strategy, command your ships and dominate the battlefield.</p>
+
+                <button class="primary-btn" onclick="startGame()">
+                    <span>DEPLOY YOUR FLEET</span>
+                    <span class="btn-arrow">↗</span>
+                </button>
+
+                <div class="welcome-meta">
+                    <span><i></i> 05 WARSHIPS READY</span>
+                    <span>MISSION STATUS: STANDBY</span>
+                </div>
+            </div>
+
+            <div class="welcome-visual">
+                <div class="visual-ring ring-one"></div>
+                <div class="visual-ring ring-two"></div>
+                <div class="visual-cross cross-one"></div>
+                <div class="visual-cross cross-two"></div>
+
+                <div class="radar-center">
+                    <div class="radar-sweep"></div>
+                    <div class="radar-ship">⚓</div>
+                    <div class="radar-point point-one"></div>
+                    <div class="radar-point point-two"></div>
+                    <div class="radar-point point-three"></div>
+                </div>
+
+                <div class="radar-label">NAVAL OPERATIONS</div>
+                <div class="radar-coordinate">SECTOR 07 / 24</div>
+                <div class="visual-status">● READY FOR DEPLOYMENT</div>
+            </div>
+
+            <div class="hero-decoration">BATTLE</div>
+        </section>
+
+        <section class="stats-section" id="statistics">
+
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">PERFORMANCE OVERVIEW</div>
+                    <h3>COMMAND STATISTICS</h3>
+                </div>
+                <span class="section-note">YOUR RECORD</span>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon orange-bg">⚔</div>
+                        <span class="stat-index">01</span>
+                    </div>
+                    <div class="stat-value">00</div>
+                    <div class="stat-label">TOTAL GAMES</div>
+                    <div class="stat-line"><span></span></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon red-bg">🏆</div>
+                        <span class="stat-index">02</span>
+                    </div>
+                    <div class="stat-value">00</div>
+                    <div class="stat-label">VICTORIES</div>
+                    <div class="stat-line"><span></span></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon yellow-bg">🎯</div>
+                        <span class="stat-index">03</span>
+                    </div>
+                    <div class="stat-value">00<span class="percent">%</span></div>
+                    <div class="stat-label">ACCURACY</div>
+                    <div class="stat-line"><span></span></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon white-bg">🚢</div>
+                        <span class="stat-index">04</span>
+                    </div>
+                    <div class="stat-value">05</div>
+                    <div class="stat-label">YOUR WARSHIPS</div>
+                    <div class="stat-line"><span></span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="game-section" id="game-modes">
+
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">CHOOSE YOUR MISSION</div>
+                    <h3>SELECT GAME MODE</h3>
+                </div>
+                <span class="section-note">3 AVAILABLE OPTIONS</span>
+            </div>
+
+            <div class="game-grid">
+
+                <div class="game-card featured">
+                    <div class="card-top">
+                        <div class="game-card-icon">🤖</div>
+                        <span class="featured-tag">✦ RECOMMENDED</span>
+                    </div>
+
+                    <div class="game-card-tag">SINGLE PLAYER</div>
+                    <h3>PLAYER VS COMPUTER</h3>
+                    <p>Challenge the intelligent AI commander. Test your strategy and conquer the ocean.</p>
+
+                    <div class="card-footer">
+                        <span>● AVAILABLE NOW</span>
+                        <button onclick="startGame()">PLAY NOW ↗</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="card-top">
+                        <div class="game-card-icon">👥</div>
+                        <span class="coming-tag">COMING SOON</span>
+                    </div>
+
+                    <div class="game-card-tag">MULTIPLAYER</div>
+                    <h3>PLAYER VS PLAYER</h3>
+                    <p>Challenge another commander and find out who truly rules the battlefield.</p>
+
+                    <div class="card-footer">
+                        <span>◷ IN DEVELOPMENT</span>
+                        <button onclick="comingSoon()">COMING SOON</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="card-top">
+                        <div class="game-card-icon">📘</div>
+                        <span class="guide-tag">GAME GUIDE</span>
+                    </div>
+
+                    <div class="game-card-tag">LEARN & MASTER</div>
+                    <h3>HOW TO PLAY</h3>
+                    <p>Learn the rules, understand your fleet and master the art of naval warfare.</p>
+
+                    <div class="card-footer">
+                        <span>✦ BEGINNER FRIENDLY</span>
+                        <button onclick="showRules()">VIEW RULES ↗</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <span>© 2026 BATTLESHIP COMMAND CENTER</span>
+            <span>BUILT FOR STRATEGY <b>✦</b> DESIGNED FOR VICTORY</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>

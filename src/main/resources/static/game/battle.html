@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATTLESHIP | Naval Combat</title>
+    <link rel="stylesheet" href="battle.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="topbar">
+        <a href="../index.html" class="logo">⚓ BATTLESHIP</a>
+        <div class="phase">PHASE 02 / NAVAL COMBAT</div>
+        <a href="game.html" class="back-btn">← Fleet Setup</a>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p class="eyebrow">NAVAL WARFARE COMMAND</p>
+            <h1>THE BATTLE BEGINS</h1>
+            <p>Destroy the enemy fleet before they destroy yours.</p>
+        </section>
+
+        <div class="battle-status">
+            <div>
+                <span class="status-dot"></span>
+                <strong id="turnStatus">YOUR TURN</strong>
+            </div>
+            <div id="gameMessage">Select an enemy cell to attack.</div>
+        </div>
+
+        <section class="battle-layout">
+
+            <div class="battle-card">
+                <div class="board-header">
+                    <div>
+                        <h2>YOUR FLEET</h2>
+                        <p>PLAYER BATTLEFIELD</p>
+                    </div>
+                    <span class="badge player-badge">PLAYER</span>
+                </div>
+
+                <div class="board" id="playerBoard"></div>
+
+                <div class="fleet-info">
+                    <span>Remaining ships</span>
+                    <strong id="playerShips">5</strong>
+                </div>
+            </div>
+
+            <div class="battle-center">
+                <div class="vs">VS</div>
+                <div class="target-icon">🎯</div>
+                <p>NAVAL COMBAT</p>
+            </div>
+
+            <div class="battle-card enemy-card">
+                <div class="board-header">
+                    <div>
+                        <h2>ENEMY FLEET</h2>
+                        <p>COMPUTER BATTLEFIELD</p>
+                    </div>
+                    <span class="badge enemy-badge">AI</span>
+                </div>
+
+                <div class="board" id="enemyBoard"></div>
+
+                <div class="fleet-info">
+                    <span>Enemy ships remaining</span>
+                    <strong id="enemyShips">5</strong>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="battle-bottom">
+            <div class="info-card">
+                <span>YOUR HITS</span>
+                <strong id="hitCount">0</strong>
+            </div>
+
+            <div class="info-card">
+                <span>YOUR MISSES</span>
+                <strong id="missCount">0</strong>
+            </div>
+
+            <div class="info-card">
+                <span>ENEMY HITS</span>
+                <strong id="enemyHitCount">0</strong>
+            </div>
+
+            <div class="info-card">
+                <span>ENEMY MISSES</span>
+                <strong id="enemyMissCount">0</strong>
+            </div>
+        </section>
+
+        <!-- MOVE HISTORY -->
+        <section class="history-section">
+
+            <div class="history-header">
+                <div>
+                    <p class="eyebrow">BATTLE RECORDS</p>
+                    <h2>MOVE HISTORY</h2>
+                    <p>Track every attack during the battle.</p>
+                </div>
+
+                <span class="history-count" id="historyCount">0 MOVES</span>
+            </div>
+
+            <div class="history-table-wrapper">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>PLAYER</th>
+                            <th>ATTACK POSITION</th>
+                            <th>RESULT</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historyList">
+                        <tr>
+                            <td colspan="4" class="empty-history">
+                                No moves recorded yet.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- GAME ACTIONS -->
+        <section class="actions">
+
+            <button id="undoBtn" type="button" disabled>
+                ↶ UNDO LAST ROUND
+            </button>
+
+            <button id="restartBtn" type="button">
+                ↻ RESTART BATTLE
+            </button>
+
+            <button id="dashboardBtn" type="button">
+                ← DASHBOARD
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        BATTLESHIP COMMAND SYSTEM • STRATEGY • PRECISION • VICTORY
+    </footer>
+
+</div>
+
+<div class="result-overlay hidden" id="resultOverlay">
+    <div class="result-box">
+        <div class="result-icon" id="resultIcon">🏆</div>
+        <h1 id="resultTitle">VICTORY!</h1>
+        <p id="resultText">The enemy fleet has been destroyed.</p>
+
+        <button id="playAgainBtn">PLAY AGAIN</button>
+        <button id="resultDashboardBtn">DASHBOARD</button>
+    </div>
+</div>
+
+<script src="battle.js"></script>
+
+</body>
+</html>

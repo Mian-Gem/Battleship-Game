@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battleship | Ship Placement</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header class="topbar">
+            <a href="../index.html" class="logo">⚓ BATTLESHIP</a>
+            <div class="top-status">
+                <span class="status-dot"></span>
+                FLEET DEPLOYMENT
+            </div>
+            <a href="../index.html" class="back-btn">← Dashboard</a>
+        </header>
+
+        <main class="main-content">
+
+            <section class="heading">
+                <div class="eyebrow">MISSION 01 / PREPARATION</div>
+                <h1>Deploy Your <span>Fleet</span></h1>
+                <p>Position your warships strategically before the battle begins.</p>
+            </section>
+
+            <div class="game-layout">
+
+                <section class="board-section">
+                    <div class="board-heading">
+                        <div>
+                            <h2>YOUR OCEAN GRID</h2>
+                            <p>10 × 10 BATTLEFIELD</p>
+                        </div>
+                        <div class="board-coordinates">A — J / 1 — 10</div>
+                    </div>
+
+                    <div class="board-wrapper">
+                        <div class="y-coordinates" id="yCoordinates"></div>
+                        <div class="board-area">
+                            <div class="x-coordinates" id="xCoordinates"></div>
+                            <div class="game-board" id="gameBoard"></div>
+                        </div>
+                    </div>
+
+                    <div class="board-legend">
+                        <span><i class="legend-box empty"></i> Empty</span>
+                        <span><i class="legend-box ship"></i> Your Ship</span>
+                        <span><i class="legend-box preview"></i> Preview</span>
+                    </div>
+                </section>
+
+                <aside class="control-panel">
+
+                    <div class="panel-card">
+                        <div class="panel-title">
+                            <h2>FLEET COMMAND</h2>
+                            <span class="fleet-count" id="fleetCount">0 / 5</span>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+
+                        <div class="ship-list" id="shipList"></div>
+                    </div>
+
+                    <div class="panel-card settings-card">
+                        <h2>DEPLOYMENT SETTINGS</h2>
+
+                        <label>SHIP ORIENTATION</label>
+                        <div class="orientation-control">
+                            <button class="orientation-btn active" id="horizontalBtn">
+                                ↔ Horizontal
+                            </button>
+                            <button class="orientation-btn" id="verticalBtn">
+                                ↕ Vertical
+                            </button>
+                        </div>
+
+                        <button class="random-btn" id="randomBtn">
+                            ✦ Random Fleet Placement
+                        </button>
+
+                        <button class="reset-btn" id="resetBtn">
+                            ↻ Reset Board
+                        </button>
+                    </div>
+
+                    <div class="instruction-card">
+                        <div class="instruction-icon">ⓘ</div>
+                        <div>
+                            <h3>COMMANDER'S TIP</h3>
+                            <p>Select a ship from the fleet list, choose its direction, then click on the grid to deploy it.</p>
+                        </div>
+                    </div>
+
+                    <button class="start-btn" id="startBattleBtn" disabled>
+                        START BATTLE <span>→</span>
+                    </button>
+
+                    <p class="start-note" id="startNote">
+                        Deploy all 5 ships to unlock battle mode.
+                    </p>
+
+                </aside>
+            </div>
+
+        </main>
+
+        <footer>
+            BATTLESHIP COMMAND CENTER <span>•</span> FLEET DEPLOYMENT SYSTEM
+        </footer>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
